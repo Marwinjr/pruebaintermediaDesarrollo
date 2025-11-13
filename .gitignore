@@ -1,0 +1,27 @@
+# === Reglas para Node.js (Tu API) ===
+
+# Ignora la carpeta de paquetes
+/ProyectoAPI/node_modules/
+
+# Ignora logs y archivos de entorno
+/ProyectoAPI/npm-debug.log*
+/ProyectoAPI/yarn-debug.log*
+/ProyectoAPI/yarn-error.log*
+/ProyectoAPI/.env
+
+
+# === Reglas para Flutter (Tu App) ===
+
+# Ignora la carpeta de build (la app compilada)
+/pruebainter_api/build/
+
+# Ignora las herramientas de Dart y logs
+/pruebainter_api/.dart_tool/
+/pruebainter_api/.pub/
+/pruebainter_api/.pub-cache/
+/pruebainter_api/pubspec.lock
+
+# Ignora archivos de configuración del editor
+/pruebainter_api/.idea/
+/pruebainter_api/.metadata
+/pruebainter_api/*.iml
